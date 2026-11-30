@@ -39,7 +39,11 @@ Upload this directory to a GitHub repository, then create a Render Web Service o
 
 ## Visual assets
 
-`public/img/` contains original generated illustrations converted to WebP without cropping. The two montage sheets and terminal illustration are retained as reference resources, not used as screenshots or interactive UI. Independent scalable SVG artwork fills the missing breach, signal and logo mark resources. Dossier cards, panels and terminal are actual HTML/CSS components. Generated images retain their original pixel dimensions (approximately 1122–1672 pixels); they are 3D-style rendered images, not rigged 3D meshes or native 4K files. The responsive mobile view uses two-column timeline cards and three-column metrics/dossiers at narrow widths for legibility.
+The active dashboard does not use cropped mockups, image atlases or resource sheets. The design-reference directory is for reference only.
+
+Seven new independent procedural 3D renders are stored in `public/img/3d/`: breach, signal and five dossier illustrations. Each is a native 3840×2160 PNG with a transparent background. They are mesh-based, stylized rather than photorealistic. The dossier art is displayed directly using HTML images, not a thumbnail inserted into a CSS paper imitation. The existing hero agent, laboratory, pattern, profile, network and vault illustrations are retained at their original resolution, with their original backgrounds; they still require a separate premium transparent artwork pass. The original logo SVG is retained. No claim of completing all 4K artwork is made.
+
+The reproducible renderer is in `tools/render-assets.cjs`. Run `node tools/render-assets.cjs` to regenerate the seven files. No dependencies are required. The responsive mobile view keeps the existing layout for legibility.
 
 ## Validation
 
